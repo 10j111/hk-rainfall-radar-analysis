@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌧️ Hong Kong 2024 Rainfall Analysis - Elegant Radar Visualization
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org)
@@ -233,3 +234,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **⭐ If this project helps your rainfall analysis or visualization work, please consider giving it a star!**
 
 *Built with ❤️ for the Hong Kong weather analysis community*
+=======
+# hk-rainfall-radar-analysis
+Elegant Hong Kong rainfall radar visualization with 94.4% performance optimization - Sophisticated animated charts with smooth transitions and professional styling
+>>>>>>> a0cf95c48064c6bc3ed6e5e1abaa81f7eb1e9173

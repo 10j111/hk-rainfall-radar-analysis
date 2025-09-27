@@ -1,0 +1,41 @@
+# Git attributes for proper handling of different file types
+
+# Text files
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+# Binary files
+*.gif binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.pdf binary
+
+# Python specific
+*.pyc binary
+*.pyo binary
+*.pyd binary
+*.so binary
+*.dll binary
+*.dylib binary
+
+# Archive files
+*.zip binary
+*.tar.gz binary
+*.tgz binary
+
+# Language detection
+*.py linguist-language=Python
+*.ipynb linguist-language=Jupyter\ Notebook
+
+# Mark vendor/generated files
+venv/* linguist-vendored
+__pycache__/* linguist-generated
+*.pyc linguist-generated
+.pytest_cache/* linguist-generated
